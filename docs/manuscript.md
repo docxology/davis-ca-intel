@@ -53,7 +53,7 @@ From a clean Davis checkout with Python 3.11 or newer:
 python3 docs/examples/stage_review.py
 ```
 
-Use a separate [Template checkout](https://github.com/docxology/template/tree/87704feae0a4490ef7dad9c931d268e8c30273c2) at `87704feae0a4490ef7dad9c931d268e8c30273c2`, with Pandoc, pandoc-crossref, and LaTeX from the [Template run guide](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/RUN_GUIDE.md). Set `davis_checkout` to the absolute Davis checkout path. Run from Template with an unused project slot.
+Use a separate [Template checkout](https://github.com/docxology/template/tree/87704feae0a4490ef7dad9c931d268e8c30273c2) at `87704feae0a4490ef7dad9c931d268e8c30273c2`, with Pandoc, pandoc-crossref, and LaTeX from the [Template run guide](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/RUN_GUIDE.md). Set `davis_checkout` to the absolute path of the physical checkout directory named `davis-ca-intel`. Run from Template with an unused project slot.
 
 ```sh
 uv sync --locked --no-dev
