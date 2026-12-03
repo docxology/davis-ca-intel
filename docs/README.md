@@ -7,6 +7,7 @@
 | [Accepted edition](edition.md) | 290 article pages / 2541 sections from DA4922, exact hashes and verification scope |
 | [Acquisition](acquisition.md) | Separate candidate acquisition, complete-corpus checks, promotion and public seeding |
 | [Manuscript](manuscript.md) | Davis-specific authored manuscript, evidence-bound native rendering and pre-publication review |
+| [Editorial artwork](assets/README.md) | Manuscript cover, source checksum, and provenance |
 | [Review readiness](review-readiness.md) | Exact candidate hashes, independent technical review and native inspection |
 | [0.1 publication](publication-0.1.md) | Preflight and remaining author/publication decisions |
 | [Sources](sources.md) | Reviewed Davis source identities, enabled inland policy and access observations |
