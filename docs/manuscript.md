@@ -64,3 +64,8 @@ uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/
 ```
 
 Read the combined PDF under `output/pdf/`, the combined HTML at `output/web/index.html`, and the reports in `output/reports/` in the Davis checkout. This documentation check retains the archived observation time and original candidate bindings in the prose. The new render receipt records the renderer used for this check. The archived review packet uses a different, separately pinned production renderer.
+
+The documentation HTML uses CDN-hosted MathJax for equations. For
+air-gapped reading with typeset equations, keep the complete [retained native
+HTML packet](../review/0.1.0-draft/web/index.html) together. Its MathJax
+assets are local and bound by the [tracked receipt](../review/0.1.0-draft/review-receipt.json).
