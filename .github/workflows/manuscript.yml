@@ -2,9 +2,9 @@ name: Davis manuscript native review
 on:
   push:
     branches: [main]
-    paths: ['docs/manuscript/**', 'docs/assets/**', 'review/**', 'package.json', 'bun.lock', '.github/workflows/manuscript.yml']
+    paths: ['docs/manuscript/**', 'docs/assets/**', 'review/**', 'package.json', 'bun.lock', '.node-version', '.github/workflows/manuscript.yml']
   pull_request:
-    paths: ['docs/manuscript/**', 'docs/assets/**', 'review/**', 'package.json', 'bun.lock', '.github/workflows/manuscript.yml']
+    paths: ['docs/manuscript/**', 'docs/assets/**', 'review/**', 'package.json', 'bun.lock', '.node-version', '.github/workflows/manuscript.yml']
   workflow_dispatch:
 permissions:
   contents: read

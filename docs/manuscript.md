@@ -22,6 +22,11 @@ can check the source against tracked public evidence without those native tools.
 The review workflow builds PDF/HTML from accepted Davis seed counts and exact
 input hashes; it does not refresh the upstream code or import Crescent findings.
 
+The [native review workflow](../.github/workflows/manuscript.yml) uses
+[the recorded Node.js release](../.node-version) and the template's pinned npm
+version to install its rendering tools. The template declares Node.js 24.x
+support. The regional commands use Bun.
+
 The [review PDF](../review/0.1.0-draft/manuscript.pdf),
 [offline HTML](../review/0.1.0-draft/web/index.html),
 [evidence](../review/0.1.0-draft/evidence.json) and
