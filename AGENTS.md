@@ -16,4 +16,4 @@ Run `bun run validate`, `bun run pages:export`, and `bun run pages:validate` for
 consumer changes. Core qualification belongs to the matching shared-package
 commit. Never fabricate a Davis code seed, source freshness, model output or
 manuscript result. Preserve raw failed evidence and separate local validation
-from hosted deployment. Follow the ancestor GitVault repository lease contract.
+from hosted deployment. Check ownership and use an isolated Git worktree.
