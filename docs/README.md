@@ -4,6 +4,7 @@
 | --- | --- |
 | [Operations](operations.md) | Independent clone, local checks, collection and hosted publication |
 | [Architecture](architecture.md) | Thin importer, shared ownership and versioned configuration |
+| [Interfaces](api/README.md) | Davis commands, configuration, hosted and static surfaces, and the pinned shared API |
 | [Accepted edition](edition.md) | 290 article pages / 2541 sections from DA4922, exact hashes and verification scope |
 | [Acquisition](acquisition.md) | Separate candidate acquisition, complete-corpus checks, promotion and public seeding |
 | [Manuscript](manuscript.md) | Davis-specific authored manuscript, evidence-bound native rendering and pre-publication review |
