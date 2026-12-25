@@ -1,7 +1,7 @@
 # Working on Davis interface documentation
 
 - Keep this guide tied to the dependency in [the manifest](../../package.json)
-  and [lockfile](../../bun.lock). Use the [pinned shared reference](https://github.com/docxology/region-intel/blob/51b18faeec1454e80a533795c6e3859eaeb5fc9b/docs/api-reference.md)
+  and [lockfile](../../bun.lock). Use the [pinned shared reference](https://github.com/docxology/region-intel/blob/13e103664886206ef8fa6022b334ff835ea511ff/docs/api-reference.md)
   for generic interfaces and the [Davis operations guide](../operations.md)
   for its regional workflow.
 - Verify consumer contracts against [the importer](../../scripts/region.ts),

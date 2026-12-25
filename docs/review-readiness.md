@@ -14,11 +14,11 @@ The tracked packet is a 0.1.0 review draft. Its direct byte bindings below come 
 
 | Item | Tracked value |
 |---|---|
-| Shared core | `51b18faeec1454e80a533795c6e3859eaeb5fc9b` |
+| Shared core | `13e103664886206ef8fa6022b334ff835ea511ff` |
 | Native Template | `c18dae54a07fe6ac3a7b1a1a274251c169a12e7a` |
-| Input fingerprint | `81b99f78d577a16cd88a71a1da2880bc789232aaaacb203d94140d95ae0823d3` |
-| PDF SHA-256 | `77deadfb4528a012881cc9af5852aa6a98a95083e3270b019a0cff876cb24659` |
-| HTML SHA-256 | `4991a48dd5ea3b95d404155f69e7cdfaad962e3f12cc8cc2851401a9233eefa3` |
+| Input fingerprint | `ad000c09a7ce225db83e2178228954a6c5102922d8587c7462a04c7002940e6a` |
+| PDF SHA-256 | `9b8ea8f96b763d304ea3ebd638e7301ed49edec99fd27b3d6a4bfede53761461` |
+| HTML SHA-256 | `2ae3358d4506734f390de06b70befecb6fc1f8ccadf28974c2d41052319c9d25` |
 | Packet inventory | 290 declared members and the review receipt |
 
 The all-article profile has median 7, minimum 0, maximum 66 and four zero-section
