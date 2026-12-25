@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc 3.12.1" />
+  <meta name="generator" content="pandoc 3.15" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <meta name="author" content="Daniel Ari Friedman" />
   <meta name="description" content="Version 0.1.0 — review draft; not a published release" />
@@ -38,27 +38,6 @@ Methods and Reproducible Publication</title>
       }
       h1 {
         font-size: 1.8em;
-      }
-    }
-    @media print {
-      html {
-        color-scheme: light only;
-      }
-      html, body, pre, code {
-        background-color: transparent;
-      }
-      body, a, a:visited, blockquote {
-        color: black;
-      }
-      pre, code {
-        padding: 0;
-      }
-      p, h2, h3 {
-        orphans: 3;
-        widows: 3;
-      }
-      h2, h3, h4 {
-        page-break-after: avoid;
       }
     }
     p {
@@ -165,7 +144,34 @@ Methods and Reproducible Publication</title>
     #TOC a:not(:hover) {
       text-decoration: none;
     }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
     span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
     div.columns{display: flex; gap: 1.5em;}
     div.column{flex: auto;}
     @media screen {
@@ -213,7 +219,7 @@ Methods and Reproducible Publication</title>
         color: #aaaaaa;
       }
     pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
-    div.sourceCode
+    div.sourceCode, :not(pre) > code.sourceCode
       {   }
     @media screen {
     pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
@@ -1414,9 +1420,9 @@ class="header-section-number">10.3</span> Candidate bindings</h2>
 <pre class="text"><code>profile: davis-ca
 municipality: DA4922
 source edition: 2d74bf8205ecde96b88b4183d4d47169d83ee910e5d1ce125fd6c77bd31eca8b
-shared runtime: 51b18faeec1454e80a533795c6e3859eaeb5fc9b
+shared runtime: 13e103664886206ef8fa6022b334ff835ea511ff
 template revision: c18dae54a07fe6ac3a7b1a1a274251c169a12e7a
-manuscript input: 81b99f78d577a16cd88a71a1da2880bc789232aaaacb203d94140d95ae0823d3</code></pre>
+manuscript input: ad000c09a7ce225db83e2178228954a6c5102922d8587c7462a04c7002940e6a</code></pre>
 <p>The complete file-by-file commitments are in evidence.json and
 review-receipt.json. template-render.json records the actual rendering
 API, template identity and native versions. Three acceptance questions

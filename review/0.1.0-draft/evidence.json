@@ -286,8 +286,8 @@
     "MONITOR_COUNT": "8",
     "VERIFIED_AT": "2026-10-31T03:39:57.381Z",
     "EDITION_ID": "2d74bf8205ecde96b88b4183d4d47169d83ee910e5d1ce125fd6c77bd31eca8b",
-    "CORE_PIN": "51b18faeec1454e80a533795c6e3859eaeb5fc9b",
-    "EVIDENCE_FINGERPRINT": "81b99f78d577a16cd88a71a1da2880bc789232aaaacb203d94140d95ae0823d3",
+    "CORE_PIN": "13e103664886206ef8fa6022b334ff835ea511ff",
+    "EVIDENCE_FINGERPRINT": "ad000c09a7ce225db83e2178228954a6c5102922d8587c7462a04c7002940e6a",
     "CODE_MEDIAN_SECTIONS": "7",
     "CODE_MAX_SECTIONS": "66",
     "CODE_MIN_SECTIONS": "0",
@@ -328,11 +328,11 @@
       "bytes": 3558
     },
     "package.json": {
-      "sha256": "b481100a7a7148a62191322c069bd0dd6d9871636c86d3b67a10bf01d0fc6f1f",
+      "sha256": "db77ebe0b7bcdb46f7bdcb591b6d3ca5b9ed612fbe4f61508e6182c92d1c1f43",
       "bytes": 3316
     },
     "bun.lock": {
-      "sha256": "b2bf5e61c2b0c46a2849e0a7a7cc5b831286b9e4b2e8942fba5f01954294a232",
+      "sha256": "1fa8f79d222b6b683df2d30594a7f7ebcf0a2c76eff0e00e23dce49d36a1ed38",
       "bytes": 8736
     },
     "pages-data/publication-input.json": {
@@ -397,7 +397,7 @@
     }
   },
   "rendererSha256": "9487afa025eadf7d3bb20ddaa042a17fffa2a0d18a39e2513a34cc89d1e6d955",
-  "inputFingerprint": "81b99f78d577a16cd88a71a1da2880bc789232aaaacb203d94140d95ae0823d3",
+  "inputFingerprint": "ad000c09a7ce225db83e2178228954a6c5102922d8587c7462a04c7002940e6a",
   "limitations": [
     "Recorded accepted seed; no new upstream acquisition",
     "Live TOC and sample do not establish all-page currentness",
