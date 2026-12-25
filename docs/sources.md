@@ -36,6 +36,19 @@ adapters are compatibility data only. They are intentionally excluded from
 `enabledMonitors`. Do not infer coverage from the presence of those fields.
 PSPS and school monitors also remain disabled until local parser/live acceptance.
 
+## Legacy schema identifier compatibility
+
+The pinned shared package still names three wire-format schemas after the
+original study region: `crescent-city-publication-input/v1` in
+`pages-data/publication-input.json`, `crescent-city-code-search/v1` in exported
+`code-index.json`, and `crescent-city-source-health/v1` in source-health
+receipts. These identifiers are retained deliberately as a compatibility
+contract with the pinned shared readers and validators; they do not claim
+Crescent City ownership or coverage. Davis identity is bound by
+`configs/davis-civic.json`, `region.json`, and the accepted edition in
+[edition.md](edition.md). Renaming the identifiers requires a reviewed
+`region-intel` release and a consumer pin update.
+
 ## Acceptance boundaries
 
 Read the actual output health receipts after each collection. Config validation

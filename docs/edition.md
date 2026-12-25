@@ -21,8 +21,14 @@ the consumer or refresh source currency. Inspect `package.json` and `bun.lock`
 for the actual installed runtime; [the docs index](README.md) links its source.
 
 See the tracked [verification report](../pages-data/verification-report.json)
-and [exact public input receipt](../pages-data/publication-input.json).
-Raw HTML, acquisition checkpoints and recovery receipts remain local and ignored.
+and [exact public input receipt](../pages-data/publication-input.json). The
+receipt retains the shared `crescent-city-publication-input/v1` schema name and
+exported code search retains `crescent-city-code-search/v1`; these legacy
+identifiers are a deliberate compatibility contract with the pinned shared
+readers, not a Davis identity binding. The
+[source review](sources.md#legacy-schema-identifier-compatibility) records the
+full exception. Raw HTML, acquisition checkpoints and recovery receipts remain
+local and ignored.
 The public corpus projection is searchable on the static site. Local GUI BM25
 search uses the separately acquired and promoted raw corpus. Optional model-backed
 RAG needs its configured model/vector services and separate acceptance.
