@@ -56,7 +56,7 @@
     "publication:check": "bun run scripts/region.ts publication:check"
   },
   "dependencies": {
-    "region-intel": "github:docxology/region-intel#13e103664886206ef8fa6022b334ff835ea511ff"
+    "region-intel": "github:docxology/region-intel#c4074cc7041ee975f434342229c49609a694e6b3"
   },
   "devDependencies": {
     "typescript": "5.9.3",
