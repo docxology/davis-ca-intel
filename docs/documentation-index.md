@@ -1,4 +1,4 @@
-# Documentation index — compliance-davis-ca-intel
+# Documentation index — davis-ca-intel
 
 | Document | Purpose |
 | --- | --- |
