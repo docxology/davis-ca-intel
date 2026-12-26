@@ -1,0 +1,6 @@
+[project]
+name = "davis-ca-intel"
+version = "4.0.0"
+description = "Civic information for Davis, California, configured as a regional consumer of a pinned Region Intel release."
+requires-python = ">=3.11"
+dependencies = []

@@ -32,3 +32,12 @@ render:
     slides: false
     docx: false
     epub: false
+
+# Standard reading-order manuscript record (docxology public-repository standard).
+files:
+  - standard_01_abstract.md
+  - standard_02_introduction.md
+  - standard_03_methods.md
+  - standard_04_results.md
+  - standard_05_discussion.md
+  - standard_06_references.md
