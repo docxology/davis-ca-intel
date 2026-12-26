@@ -1,0 +1,13 @@
+{
+  "title": "Davis CA Intel",
+  "version": "4.0.0",
+  "license": "CC-BY-SA-4.0",
+  "upload_type": "software",
+  "description": "Configured civic intelligence deployment for Davis, California powered by region-intel.",
+  "creators": [
+    {
+      "name": "Friedman, Daniel Ari",
+      "orcid": "0000-0001-6232-9096"
+    }
+  ]
+}
