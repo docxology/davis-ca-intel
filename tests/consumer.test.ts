@@ -11,3 +11,13 @@ test("installed shared package admits regional identity and rejects crossed poli
  expect(()=>loadDeployment(root)).toThrow();
  }finally{rmSync(root,{recursive:true});}
 });
+
+test("manuscript config.json and config.yaml agree on title, version, and authors",()=>{
+ const json=JSON.parse(readFileSync("docs/manuscript/config.json","utf8"));
+ const yaml=readFileSync("docs/manuscript/config.yaml","utf8");
+ const title=yaml.match(/^\s*title:\s*"([^"]+)"/m)?.[1];
+ const version=yaml.match(/^\s*version:\s*"([^"]+)"/m)?.[1];
+ expect(json.title).toBe(title);
+ expect(json.version).toBe(version);
+ for (const author of json.authors) expect(yaml).toContain(`name: "${author}"`);
+});

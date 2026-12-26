@@ -21,4 +21,4 @@ Numbered sections are template project inputs. Figure paths beginning with
 complete rendered view and portable figure files, use the
 [review edition](../../review/README.md) and its declared assets.
 
-For the independent [pinned Template documentation check](../manuscript.md#pinned-template-offline-check), `config.yaml` and `preamble.md` define the direct Template projection. The established regional workflow continues to consume `config.json`.
+For the independent [pinned Template documentation check](../manuscript.md#pinned-template-offline-check), `config.yaml` and `preamble.md` define the direct Template projection. The established regional workflow continues to consume `config.json`. The two files are intentionally kept for their two consumers; `tests/consumer.test.ts` enforces that their title, version, and author metadata stay in sync, so edits must update both together.
