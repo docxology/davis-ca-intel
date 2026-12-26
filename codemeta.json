@@ -1,0 +1,17 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "compliance-davis-ca-intel",
+  "description": "Civic information for Davis, California, configured as a regional consumer of a pinned Region Intel release.",
+  "version": "4.0.0",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "codeRepository": "https://github.com/docxology/compliance-davis-ca-intel",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Daniel Ari",
+      "familyName": "Friedman"
+    }
+  ],
+  "dateCreated": "2026-12-26"
+}

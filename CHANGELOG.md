@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+## [4.0.0] - 2026-12-24
+
+Current application release. The dated notes below retain prior hosted/manuscript deployment history.
+
 ## Hosted native font preparation
 
 - Install the explicit OpenType font packages and verify all ten required files
