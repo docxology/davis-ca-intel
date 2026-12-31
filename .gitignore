@@ -15,3 +15,7 @@ node_modules/
 review/.review-build-*/
 
 .template/
+
+# Generated artifacts
+__pycache__/
+*.pyc
