@@ -4,7 +4,7 @@
   "name": "davis-ca-intel",
   "description": "Civic information for Davis, California, configured as a regional consumer of a pinned Region Intel release.",
   "version": "4.0.0",
-  "license": "https://spdx.org/licenses/Apache-2.0",
+  "license": "https://spdx.org/licenses/CC-BY-SA-4.0",
   "codeRepository": "https://github.com/docxology/davis-ca-intel",
   "author": [
     {
