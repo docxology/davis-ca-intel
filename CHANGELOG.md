@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Verify every public Davis article and the full set against the recorded
+  edition. Document why five pairs share a source digest and which field
+  identifies each export.
+
 ## [4.0.0] - 2026-12-24
 
 Current application release. The dated notes below retain prior hosted/manuscript deployment history.
