@@ -32,3 +32,24 @@ local and ignored.
 The public corpus projection is searchable on the static site. Local GUI BM25
 search uses the separately acquired and promoted raw corpus. Optional model-backed
 RAG needs its configured model/vector services and separate acceptance.
+
+## Verify a public article
+
+Look up an article by its `guid`. The [manifest](../pages-data/manifest.json)
+records the digest of the raw HTML in `sha256`. The original verifier checked
+those bytes at acquisition time. Its `sha256Match` flag records that check.
+Raw HTML is absent from the public seed, so a fresh checkout cannot repeat it.
+
+Five pairs of article IDs share a recorded raw HTML digest. For example,
+28.01 has 22 sections and 28.03 has none. Grouping by `sha256` would collapse
+these two records. To verify the public content, use `exportedArticleSha256`
+in [the export](../pages-data/davis-ca-code.json). It covers the article ID,
+title, number, URL, source digest and ordered section fields. It identifies
+an export, so it does not establish that the text alone is unique.
+
+Run `bun test tests/public-seed.test.ts` after the frozen install. This
+uses the pinned shared exporter to recompute the 290 article digests, check
+each ID and section count against the manifest and compare the complete set
+with `binding.articleSetSha256` in the [verification report](../pages-data/verification-report.json).
+All 290 export digests in this edition are distinct. This offline check
+does not retrieve or date a new edition.
